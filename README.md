@@ -163,4 +163,4 @@ This project was created as part of my practical learning in AWS Cloud Computing
 
 ## Project Architecture
 
-![AWS Terraform Architecture](screenshot/project-architecture.png)
+![AWS Terraform Architecture](screenshot/architecture.png)
