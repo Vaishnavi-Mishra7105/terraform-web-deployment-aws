@@ -160,3 +160,7 @@ This project was created as part of my practical learning in AWS Cloud Computing
 **Web Server:** Apache HTTP Server
 
 **Automation Tool:** Terraform
+
+## Project Architecture
+
+![AWS Terraform Architecture](screenshots/project-architecture.png)
